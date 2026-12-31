@@ -1,3 +1,21 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Log files
 *.log
+
+# Environment files
+.env
+.env.*
+
+# Cache
+.vite/
+.cache/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
