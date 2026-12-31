@@ -1,0 +1,8 @@
+Human models, textures and locomotion/celebration animations: Microsoft Rocketbox Avatar Library
+(https://github.com/microsoft/Microsoft-Rocketbox), MIT licence, see ROCKETBOX-LICENSE.txt.
+Kits were repainted for STADIX. The players depict no real footballer.
+Kick motion: Carnegie Mellon University Motion Capture Database (mocap.cs.cmu.edu), trial 10_01,
+BVH conversion by B. Hahne. The database was created with funding from NSF EIA-0196217.
+
+Spectators (public/crowd/): adult and child avatars and motion clips from the same Microsoft Rocketbox
+Avatar Library, MIT licence (ROCKETBOX-LICENSE.txt), simplified and baked for STADIX.
